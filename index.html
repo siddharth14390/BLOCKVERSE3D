@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>BLOCKVERSE 3D</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <div id="loading">
+    <h1>BLOCKVERSE 3D</h1>
+    <p>Generating your world...</p>
+  </div>
+
+  <div id="game">
+    <div id="crosshair">+</div>
+
+    <div id="topbar">
+      <div class="logo">⛏ BLOCKVERSE</div>
+      <div id="coordinates">X: 0 | Y: 0 | Z: 0</div>
+      <button id="pauseBtn">Ⅱ</button>
+    </div>
+
+    <div id="hotbar"></div>
+
+    <div id="mobileControls">
+      <div id="joystick">
+        <div id="joystickKnob"></div>
+      </div>
+      <button id="jumpBtn">JUMP</button>
+      <button id="breakBtn">MINE</button>
+      <button id="placeBtn">PLACE</button>
+    </div>
+
+    <div id="startScreen">
+      <h1>BLOCKVERSE 3D</h1>
+      <p>Explore a world made of blocks.</p>
+      <button id="playBtn">PLAY GAME</button>
+      <p class="small">PC: WASD to move · Mouse to look · Space to jump</p>
+      <p class="small">Mobile: Joystick to move · Drag screen to look</p>
+    </div>
+
+    <div id="pauseScreen" class="hidden">
+      <h1>PAUSED</h1>
+      <button id="resumeBtn">RESUME</button>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+
+</body>
+</html>
